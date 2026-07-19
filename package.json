@@ -1,0 +1,30 @@
+{
+  "name": "be-brief-opencode-plugin",
+  "version": "1.0.0",
+  "description": "OpenCode plugin that appends '**BE BRIEF**' to every user message sent to the LLM.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc"
+  },
+  "keywords": [
+    "opencode",
+    "opencode-plugin"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rajpopat27/be-brief-opencode-plugin.git"
+  },
+  "peerDependencies": {
+    "@opencode-ai/plugin": "*"
+  },
+  "devDependencies": {
+    "@opencode-ai/plugin": "latest",
+    "typescript": "^5.6.0"
+  }
+}
